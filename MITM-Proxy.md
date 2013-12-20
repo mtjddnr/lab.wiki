@@ -54,3 +54,4 @@ mitmproxy라는 프로그램으로 피시에 프록시 서버를 돌려놓고 �
 그리고 맥 사용자를 위해 AppleScript기반으로 원래 터미널로 실행되는것을 앱으로 뜨도록 만들었습니다.
 https://github.com/mtjddnr/lab/archive/mitmproxy.zip
 
+- 기본 http(80)과 https(443)을 거치지않고 직접 소켓통신으로 구현된 앱은 뜨지 않습니다.
