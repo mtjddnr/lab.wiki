@@ -32,5 +32,25 @@ mitmproxy라는 프로그램으로 피시에 프록시 서버를 돌려놓고 �
 - 탭 키: 서버의 요청데이터(request)와 반환데이터(response)를 확인할수 있습니다.
 - q 키: 원래 목록으로 돌아갑니다. (혹은 종료)
 
+##HTTPS##
+보안 프로토콜을 사용하는 경우는 작동이 안됩니다.
+그래서 따로 인증서를 기기에 설치해야합니다.
 
+한번 프로그램을 실행하면 `~/.mitmproxy` 위치에 폴더가 생성됩니다.
+![2013-12-19 10 36 55](https://f.cloud.github.com/assets/581101/1788559/6373df7a-6930-11e3-9691-625b94e51ca7.png)
+
+이 파일들 중에서 `mitmproxy-ca-cert.pem`파일을 기기로 넣어서 설치를 합니다. (보통 메일앱을 사용합니다)
+
+![ios-profile](https://f.cloud.github.com/assets/581101/1788564/a5ad6906-6930-11e3-91bd-a22f2e6fcea2.png)
+
+*자세한건 http://mitmproxy.org/doc/ssl.html 에서 참고
+
+인증서를 설치하면 https통신까지 다 확인 가능합니다.
+
+###마치며###
+여기까지 간단히 기본만 소개했습니다.
+
+
+그리고 맥 사용자를 위해 AppleScript기반으로 원래 터미널로 실행되는것을 앱으로 뜨도록 만들었습니다.
+https://github.com/mtjddnr/lab/archive/mitmproxy.zip
 
