@@ -1,4 +1,5 @@
 https://code.google.com/p/google-authenticator/
+소스 빌드 작업이 필요하기 때문에 xcode나 command line tool이 설치되어 있어야 합니다.
 
 ## 1. 사이트에서 소스를 다운 받고 압축을 풉니다.
 https://code.google.com/p/google-authenticator/downloads/list
