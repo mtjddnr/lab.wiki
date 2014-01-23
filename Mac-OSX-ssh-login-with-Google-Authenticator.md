@@ -80,3 +80,6 @@ Verification code:
 Last login: Wed Jan 22 19:57:39 2014 from 10.0.0.114
 mini:~ user$ 
 ```
+
+----
+http://www.howtogeek.com/121650/how-to-secure-ssh-with-google-authenticators-two-factor-authentication/
