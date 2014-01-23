@@ -5,9 +5,9 @@ https://code.google.com/p/google-authenticator/downloads/list
 
 ## 2. Make & Install
 ```
-cd libpam-google-authenticator-1.0
-sudo make install
-sudo cp pam_google_authenticator.so /usr/lib/pam
+mini:~ user$ cd libpam-google-authenticator-1.0
+mini:libpam-google-authenticator-1.0 user$ sudo make install
+mini:libpam-google-authenticator-1.0 user$ sudo cp pam_google_authenticator.so /usr/lib/pam
 ```
 
 ## 3. Config SSH
