@@ -1,5 +1,7 @@
 https://code.google.com/p/google-authenticator/
 
+You need xcode installed or command line tool installed
+
 ## 1. Download source & unpack
 https://code.google.com/p/google-authenticator/downloads/list
 
