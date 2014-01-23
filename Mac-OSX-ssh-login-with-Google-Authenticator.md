@@ -63,10 +63,10 @@ mini:~ suer$
 ## 6. Google Authenticator App
 1. Add Entry 
 
-![img_0255](https://f.cloud.github.com/assets/581101/1981263/33dc21fa-83d4-11e3-9466-b24c7902d248.PNG)
+  ![img_0255](https://f.cloud.github.com/assets/581101/1981263/33dc21fa-83d4-11e3-9466-b24c7902d248.PNG)
 2. Select `Manual Entry`
 
-![img_0256](https://f.cloud.github.com/assets/581101/1981268/612c3f00-83d4-11e3-8b79-a7332cb5f0a0.PNG)
+  ![img_0256](https://f.cloud.github.com/assets/581101/1981268/612c3f00-83d4-11e3-8b79-a7332cb5f0a0.PNG)
 3. Type secret key into `Key`
 ex) Your new secret key is: `ABCDEFGHIJKLMNOP`
 
