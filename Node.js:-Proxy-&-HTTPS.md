@@ -1,3 +1,6 @@
+certs하위로 인증서 파일을 준비
+- 예) domain.com.key, domain.com.crt, domain.com.ca-bundle
+
 ```
 var https = require('https'),
     fs = require("fs"),
