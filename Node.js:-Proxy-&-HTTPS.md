@@ -21,7 +21,7 @@ var certs = {
   	"domain2.com": getCredentialsContext("domain2.com"),
   	"domain3.com": getCredentialsContext("domain3.com")
 };
-var defaultCer = "mini_smoon_kr";
+var defaultCer = "domain.com";
 
 var options = {
 	https: {
