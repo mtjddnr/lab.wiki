@@ -1,4 +1,7 @@
-certs하위로 인증서 파일을 준비
+node-http-proxy 설치
+- https://github.com/nodejitsu/node-http-proxy
+
+certs하위로 도메인별 인증서 파일을 준비
 - 예) domain.com.key, domain.com.crt, domain.com.ca-bundle
 
 ```
