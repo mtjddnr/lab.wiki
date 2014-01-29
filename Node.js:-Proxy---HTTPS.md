@@ -14,9 +14,9 @@ function getCredentialsContext(cer){
 }
 
 var certs = {
-	"mini.smoon.kr":  getCredentialsContext("mini_smoon_kr"),
-  	"sub.smoon.kr": getCredentialsContext("sub_smoon_kr"),
-  	"research.smoon.kr": getCredentialsContext("research_smoon_kr")
+	"domain.com":  getCredentialsContext("domain.com"),
+  	"domain2.com": getCredentialsContext("domain2.com"),
+  	"domain3.com": getCredentialsContext("domain3.com")
 };
 var defaultCer = "mini_smoon_kr";
 
@@ -31,10 +31,10 @@ var options = {
 	},
 	hostnameOnly: true,
 	router: {
-		'mini.smoon.kr':  '127.0.0.1:8011',
-		'sub.smoon.kr': '127.0.0.1:8012',
-		'research.smoon.kr': '127.0.0.1:8013'
+		'domain.com':  '127.0.0.1:8080',
+		'domain2.com': '127.0.0.1:8081',
+		'domain3.com': '127.0.0.1:8082'
 	}
 };
-httpProxy.createServer(options).listen(8000);
+httpProxy.createServer(options).listen(443);
 ```
